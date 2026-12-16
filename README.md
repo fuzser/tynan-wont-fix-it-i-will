@@ -1,6 +1,6 @@
 # 泰南不修我来修 / If Tynan Won't Fix It, I Will
 
-RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.0.5](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
+RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.0.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
 
 启用《异象》时，新生成的非自然黑暗任务会让夜魔优先从黑暗处进场，已生成的任务沿用原先保存的进场方式。世界地图上的商队成员也可以按用药政策使用血清。血清修复来自 [Caravan Serum Fix](https://github.com/fuzser/Caravan-Serum-Fix)。
 
@@ -12,11 +12,25 @@ RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 
 
 新生成的矿点和任务地点可以从所有符合条件的地块中抽取，修复结果容易集中在殖民地某一侧的问题。远程矿物扫描仪仍优先搜寻附近的地块。
 
+## 1.0.6 新增修复
+
+多据点事件（《异象》）：非自然黑暗和隐形怪来袭会发生在事件原本选中的殖民地，避免小型分基地承受主基地强度的袭击。已生成的任务保留原目标。
+
+虚空挑衅（《异象》）：地图上没有可供吞噬者登陆的河流或海岸时，仪式会排除水袭，仍可抽取其他符合条件的事件。
+
+神秘加入者（《异象》）：生成新加入者时会排除互斥的特征，也不会误删其他加入者的候选特征。
+
+逆重飞船（《奥德赛》）：飞船地基上铺设的草垫能正常减少动物污物。降落后，尚未执行的电器开关指令会重新出现，等待殖民者操作。
+
+泌乳（《异象》和《生物科技》）：拥有身体掌控特征且无需进食的角色会按正常饱食时的速度恢复母乳。
+
+受精蛋（原版）：受精蛋因温度不适变成普通蛋时，会保留原来的禁用状态。
+
 安装时保留 `About` 和 `1.7` 目录，将整个 Mod 文件夹放入 RimWorld 的 `Mods`。请在 Harmony 和已启用的相关 DLC 之后加载。DLC 均为可选，每项修复只在其所需的 DLC 全部启用时生效。请停用独立的 Caravan Serum Fix。
 
 ## English
 
-A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.0.5](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
+A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.0.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
 
 With Anomaly active, newly generated Unnatural Darkness quests have Noctols look for dark places to enter. Existing quests keep their saved arrival mode. Caravan members on the world map can use serums under their drug policy. The serum patch comes from [Caravan Serum Fix](https://github.com/fuzser/Caravan-Serum-Fix).
 
@@ -27,5 +41,19 @@ With Ideology active, reforms immediately refresh construction permissions for s
 Colonists with an animal bond can disturb sleeping pawns by walking nearby. The existing exemptions for partners and animals still apply.
 
 New mineral deposits and quest sites can be selected from all eligible tiles, fixing a bias that could cluster them on one side of the colony. The long-range mineral scanner still favors nearby tiles.
+
+### New in 1.0.6
+
+Multiple colonies (Anomaly). Unnatural Darkness and Sightstealer arrivals now affect the settlement originally targeted by the incident. A small outpost no longer receives an attack meant for a larger colony. Existing quests keep their targets.
+
+Void provocation (Anomaly). When a map has no suitable river or coast for devourers to emerge from, the ritual excludes water assaults and can still select other eligible incidents.
+
+Creepjoiners (Anomaly). New arrivals respect mutually exclusive traits. Generating one creepjoiner no longer removes options for later arrivals.
+
+Gravships (Odyssey). Straw matting on gravship substructure reduces animal filth as expected. Pending switch orders reappear after landing so colonists can carry them out.
+
+Lactation (Anomaly and Biotech). Pawns with Body Mastery who have no need for food replenish milk at the normal well-fed rate.
+
+Fertilized eggs (base game). Eggs keep their forbidden status when temperature damage turns them into unfertilized eggs.
 
 Place the mod folder in RimWorld's `Mods` directory with its `About` and `1.7` folders intact. Load it after Harmony and any relevant active DLC. All DLC are optional, and each fix only runs when all its required expansions are active. Disable the standalone Caravan Serum Fix.
