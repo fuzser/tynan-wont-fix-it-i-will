@@ -1,6 +1,6 @@
 # 泰南不修我来修 / If Tynan Won't Fix It, I Will
 
-RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.0.7](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
+RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.0.8](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
 
 启用《异象》时，新生成的非自然黑暗任务会让夜魔优先从黑暗处进场，已生成的任务沿用原先保存的进场方式。世界地图上的商队成员也可以按用药政策使用血清。血清修复来自 [Caravan Serum Fix](https://github.com/fuzser/Caravan-Serum-Fix)。
 
@@ -11,6 +11,14 @@ RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 
 与动物有羁绊的殖民者在睡眠者身边走动时，仍会正常触发睡眠打扰判定。伴侣和动物原有的豁免仍然适用。
 
 新生成的矿点和任务地点可以从所有符合条件的地块中抽取，修复结果容易集中在殖民地某一侧的问题。远程矿物扫描仪仍优先搜寻附近的地块。
+
+## 1.0.8 新增修复
+
+成年（原版）：即使提前发育完成，殖民者满 18 岁时也会获得成年体型、生命值和近战伤害。
+
+培养舱（《生物科技》）：生母在分娩前被卖掉时，玩家培养舱里的孩子出生后不再继承奴隶身份标记。旧存档中的自由殖民者也不再误显奴隶标签。
+
+剧本特性（《生物科技》）：生成新角色时，剧本不会随机移除基因赋予的特性，也会保留天生符合剧本要求的特性。两者冲突时保留生效的基因特性。已有角色不会重新生成特性。
 
 ## 1.0.7 新增修复
 
@@ -38,7 +46,7 @@ RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 
 
 ## English
 
-A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.0.7](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
+A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.0.8](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
 
 With Anomaly active, newly generated Unnatural Darkness quests have Noctols look for dark places to enter. Existing quests keep their saved arrival mode. Caravan members on the world map can use serums under their drug policy. The serum patch comes from [Caravan Serum Fix](https://github.com/fuzser/Caravan-Serum-Fix).
 
@@ -49,6 +57,14 @@ With Ideology active, reforms immediately refresh construction permissions for s
 Colonists with an animal bond can disturb sleeping pawns by walking nearby. The existing exemptions for partners and animals still apply.
 
 New mineral deposits and quest sites can be selected from all eligible tiles, fixing a bias that could cluster them on one side of the colony. The long-range mineral scanner still favors nearby tiles.
+
+### New in 1.0.8
+
+Adulthood (base game). Colonists gain adult body size, health and melee damage at 18 even if they finished growing early.
+
+Growth vats (Biotech). Babies born in player-owned vats no longer inherit a slave designation if their genetic mother was sold before birth. Free colonists in older saves also lose the incorrect slave label on the Social tab.
+
+Scenario traits (Biotech). When generating new pawns, scenarios no longer randomly remove traits granted by genes. Natural traits that already match a scenario rule are also protected. Active gene traits take priority in a conflict. Existing pawns keep their current traits.
 
 ### New in 1.0.7
 
