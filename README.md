@@ -2,90 +2,144 @@
 
 RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.0.8](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
 
-启用《异象》时，新生成的非自然黑暗任务会让夜魔优先从黑暗处进场，已生成的任务沿用原先保存的进场方式。世界地图上的商队成员也可以按用药政策使用血清。血清修复来自 [Caravan Serum Fix](https://github.com/fuzser/Caravan-Serum-Fix)。
+### 1.0.8
 
-同时启用《异象》和《奥德赛》时，勾选逆重飞船起飞界面的殖民地动物登船选项，也会召集殖民地食尸鬼登船。开始准备起飞时，倒地、已征召或处于精神崩溃状态的食尸鬼会被跳过。
+**满 18 岁体型仍是 0.8（原版）。提前发育完成的角色出培养舱后，躯干生命值可能一直是 36，近战伤害只有 75%。**<br>
+修复后，满 18 岁时体型升至 1，躯干生命值升至 40，近战伤害恢复到 100%。
 
-启用《文化》时，文化改革会立即刷新风格专属建筑的施工权限。加入图腾风格后，信徒可以直接建造相应蓝图，无需重新读档。
+**培养舱婴儿被标成奴隶（生物科技）。生母被卖后，孩子明明是自由殖民者，社交面板却显示“奴隶”。**<br>
+修复后，玩家培养舱里的新生儿不再继承该标记，旧存档也会隐藏错误标签。
 
-与动物有羁绊的殖民者在睡眠者身边走动时，仍会正常触发睡眠打扰判定。伴侣和动物原有的豁免仍然适用。
+**开局时基因特性消失（生物科技）。剧本强制特性可能挤掉心灵失聪等特性，基因却仍然生效。**<br>
+修复后，新角色保留基因特性和天生符合剧本要求的特性。冲突时生效的基因优先，已有角色不变。
 
-新生成的矿点和任务地点可以从所有符合条件的地块中抽取，修复结果容易集中在殖民地某一侧的问题。远程矿物扫描仪仍优先搜寻附近的地块。
+### 1.0.7
 
-## 1.0.8 新增修复
+**商队抵达时飞行动物报错（原版）。鸡等动物刚开始移动就已到达目标，切换任务时可能报错。**<br>
+修复后，动物能直接开始下一项任务。
 
-成年（原版）：即使提前发育完成，殖民者满 18 岁时也会获得成年体型、生命值和近战伤害。
+**游玩时间停止增长（原版）。高帧率下，长期存档的计时可能停住或失准。**<br>
+修复后，继续正常累计，过去的误差不追溯调整。
 
-培养舱（《生物科技》）：生母在分娩前被卖掉时，玩家培养舱里的孩子出生后不再继承奴隶身份标记。旧存档中的自由殖民者也不再误显奴隶标签。
+**灵能专注度滑块松不开（皇权）。在左下角角色面板上松开鼠标后，点击地图可能卡在框选状态。**<br>
+修复后，松开即结束拖动，地图可正常点选。
 
-剧本特性（《生物科技》）：生成新角色时，剧本不会随机移除基因赋予的特性，也会保留天生符合剧本要求的特性。两者冲突时保留生效的基因特性。已有角色不会重新生成特性。
+### 1.0.6
 
-## 1.0.7 新增修复
+**非自然黑暗或隐形怪来袭选错殖民地（异象）。小分基地可能承受主基地规模的袭击。**<br>
+修复后，新事件发生在计算威胁时选定的据点，已有任务不变。
 
-飞行动物（原版）：鸡等会飞的动物随商队抵达目的地时，如果刚开始移动就已经到达，切换任务不再报错。
+**虚空挑衅成功却没有事件（异象）。没有合适河流或海岸的地图也可能抽到吞噬者水袭。**<br>
+修复后，排除无法发生的水袭，其他符合条件的事件仍可触发。
 
-游玩时间（原版）：长时间游玩的存档在高帧率下仍能正常累计游玩时间。此前多算或漏算的时间不会追溯调整。
+**神秘加入者出现互斥特征（异象）。生成一名加入者还可能删掉后续人选的可选特征。**<br>
+修复后，新人不会同时获得互斥特征，也不会影响下一人的选项。
 
-灵能专注度（《皇权》）：拖动目标滑块后，在左下角角色信息面板上松开鼠标也能结束拖动，接下来点击地图不会卡在框选状态。
+**逆重飞船草垫不减动物污物（奥德赛）。**<br>
+修复后，铺在飞船地基上的草垫也能减少动物污物。
 
-## 1.0.6 新增修复
+**逆重飞船降落后开关指令消失（奥德赛）。**<br>
+修复后，未执行的电器开关指令会重新出现，殖民者可继续操作。
 
-多据点事件（《异象》）：非自然黑暗和隐形怪来袭会发生在事件原本选中的殖民地，避免小型分基地承受主基地强度的袭击。已生成的任务保留原目标。
+**身体掌控导致泌乳停止（异象与生物科技）。无需进食的角色可能无法恢复母乳。**<br>
+修复后，母乳按正常饱食速度恢复。
 
-虚空挑衅（《异象》）：地图上没有可供吞噬者登陆的河流或海岸时，仪式会排除水袭，仍可抽取其他符合条件的事件。
+**受精蛋变成普通蛋后自动解除禁用（原版）。**<br>
+修复后，温度损伤导致的转变会保留原来的禁用状态。
 
-神秘加入者（《异象》）：生成新加入者时会排除互斥的特征，也不会误删其他加入者的候选特征。
+### 1.0.5
 
-逆重飞船（《奥德赛》）：飞船地基上铺设的草垫能正常减少动物污物。降落后，尚未执行的电器开关指令会重新出现，等待殖民者操作。
+**有动物羁绊的殖民者走过床边不会打扰睡眠（原版）。**<br>
+修复后，恢复正常睡眠打扰判定，伴侣和动物仍享有原有豁免。
 
-泌乳（《异象》和《生物科技》）：拥有身体掌控特征且无需进食的角色会按正常饱食时的速度恢复母乳。
+**远程矿物扫描仪发现的矿点和新任务地点容易集中在殖民地一侧（原版）。**<br>
+修复后，所有合格地块都有机会入选，扫描仪仍优先附近地块。
 
-受精蛋（原版）：受精蛋因温度不适变成普通蛋时，会保留原来的禁用状态。
+### 早期修复
 
-安装时保留 `About` 和 `1.7` 目录，将整个 Mod 文件夹放入 RimWorld 的 `Mods`。请在 Harmony 和已启用的相关 DLC 之后加载。DLC 均为可选，每项修复只在其所需的 DLC 全部启用时生效。请停用独立的 Caravan Serum Fix。
+**非自然黑暗中夜魔从亮处进场（异象）。**<br>
+修复后，新任务优先从黑暗处进场，已有任务沿用原进场方式。
+
+**商队在世界地图按用药政策使用血清时报错（异象）。**<br>
+修复后，可正常使用血清，时机、剂量和效果不变。
+
+**勾选“殖民地动物登船”后食尸鬼仍不上逆重飞船（异象与奥德赛）。**<br>
+修复后，该选项也会召集殖民地食尸鬼，准备起飞时倒地、已征召或精神崩溃者除外。
+
+**文化改革后无法建造新风格建筑（文化）。**<br>
+修复后，信徒可立即建造对应蓝图，无需重新读档。
+
+只需 Harmony。在 Harmony 和已启用的 DLC 之后加载。DLC 可选，每项修复仅在所需 DLC 全部启用时生效。已包含 WorldLeader 的商队血清修复，请停用独立版。异象由 Ludeon Studios 开发。 https://github.com/fuzser/Caravan-Serum-Fix
 
 ## English
 
 A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.0.8](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
 
-With Anomaly active, newly generated Unnatural Darkness quests have Noctols look for dark places to enter. Existing quests keep their saved arrival mode. Caravan members on the world map can use serums under their drug policy. The serum patch comes from [Caravan Serum Fix](https://github.com/fuzser/Caravan-Serum-Fix).
+### 1.0.8
 
-With Anomaly and Odyssey both active, selecting “Board colony animals” during gravship launch setup also orders colony ghouls to board. Ghouls that are downed, drafted, or in a mental break when launch preparation begins are skipped.
+**Body size stays at 0.8 after age 18 (base game). Early growth in a vat can leave adults with 36 torso HP and 75% melee damage.**<br>
+Fixed — At 18, body size reaches 1, torso HP reaches 40 and melee damage reaches 100%.
 
-With Ideology active, reforms immediately refresh construction permissions for style-specific buildings. After adding the Totemic style, believers can build the corresponding blueprints without reloading the save.
+**Growth vat babies labeled as slaves (Biotech). After their genetic mother is sold, free colonists can show “Slave” on the Social tab.**<br>
+Fixed — Player-owned vats no longer pass on that designation. Old saves also hide the incorrect label.
 
-Colonists with an animal bond can disturb sleeping pawns by walking nearby. The existing exemptions for partners and animals still apply.
+**Gene-forced traits disappear at game start (Biotech). Scenario traits can remove Psychically deaf while the gene stays active.**<br>
+Fixed — New pawns keep gene traits and natural matches for scenario traits. Active genes win conflicts. Existing pawns are unchanged.
 
-New mineral deposits and quest sites can be selected from all eligible tiles, fixing a bias that could cluster them on one side of the colony. The long-range mineral scanner still favors nearby tiles.
+### 1.0.7
 
-### New in 1.0.8
+**Flying animal errors on caravan arrival (base game). Chickens and other flyers can throw an error when a move job ends immediately at its destination.**<br>
+Fixed — They can start their next job normally.
 
-Adulthood (base game). Colonists gain adult body size, health and melee damage at 18 even if they finished growing early.
+**Play time counter freezes (base game). Long saves can stop counting time or lose accuracy at high FPS.**<br>
+Fixed — Counting resumes normally. Earlier errors are unchanged.
 
-Growth vats (Biotech). Babies born in player-owned vats no longer inherit a slave designation if their genetic mother was sold before birth. Free colonists in older saves also lose the incorrect slave label on the Social tab.
+**Psyfocus slider stuck dragging (Royalty). Releasing over the lower-left inspect panel can leave map clicks stuck in box selection.**<br>
+Fixed — Releasing ends the drag and map clicks work normally.
 
-Scenario traits (Biotech). When generating new pawns, scenarios no longer randomly remove traits granted by genes. Natural traits that already match a scenario rule are also protected. Active gene traits take priority in a conflict. Existing pawns keep their current traits.
+### 1.0.6
 
-### New in 1.0.7
+**Unnatural Darkness or Sightstealers target the wrong colony (Anomaly). A small outpost can face a main-base attack.**<br>
+Fixed — New incidents hit the colony used to calculate threat. Existing quests keep their targets.
 
-Flying animals (base game). Chickens and other flying animals no longer cause an error when they reach a caravan destination and immediately finish a movement job at their current position.
+**Void provocation succeeds but nothing happens (Anomaly). Devourer water assaults can roll without a suitable river or coast.**<br>
+Fixed — Impossible assaults are excluded. Other eligible events can still occur.
 
-Play time (base game). Long-running saves keep counting play time correctly at high frame rates. This does not retroactively correct earlier overcounts or missed time.
+**Creepjoiners get mutually exclusive traits (Anomaly). Generating one can also remove options for later arrivals.**<br>
+Fixed — New arrivals respect exclusions and leave later options intact.
 
-Psyfocus (Royalty). Releasing the target slider over the lower-left inspect panel ends the drag. The next click on the map no longer leaves the selection box stuck.
+**Straw matting fails to reduce animal filth on gravships (Odyssey).**<br>
+Fixed — It also reduces filth on gravship substructure.
 
-### New in 1.0.6
+**Pending switch orders vanish after gravship landing (Odyssey).**<br>
+Fixed — Unfinished flick orders reappear for colonists to carry out.
 
-Multiple colonies (Anomaly). Unnatural Darkness and Sightstealer arrivals now affect the settlement originally targeted by the incident. A small outpost no longer receives an attack meant for a larger colony. Existing quests keep their targets.
+**Lactation stalls with Body Mastery (Anomaly and Biotech). Pawns without a food need may stop producing milk.**<br>
+Fixed — Milk replenishes at the normal well-fed rate.
 
-Void provocation (Anomaly). When a map has no suitable river or coast for devourers to emerge from, the ritual excludes water assaults and can still select other eligible incidents.
+**Fertilized eggs become unforbidden after temperature damage (base game).**<br>
+Fixed — Eggs keep their forbidden status when they become unfertilized.
 
-Creepjoiners (Anomaly). New arrivals respect mutually exclusive traits. Generating one creepjoiner no longer removes options for later arrivals.
+### 1.0.5
 
-Gravships (Odyssey). Straw matting on gravship substructure reduces animal filth as expected. Pending switch orders reappear after landing so colonists can carry them out.
+**Colonists bonded to animals never disturb sleep when walking past beds (base game).**<br>
+Fixed — Normal disturbed sleep checks apply. Partners and animals keep their exemptions.
 
-Lactation (Anomaly and Biotech). Pawns with Body Mastery who have no need for food replenish milk at the normal well-fed rate.
+**Long-range mineral scanner deposits and quest sites cluster on one side of the colony (base game).**<br>
+Fixed — All eligible tiles can be picked. The scanner still favors nearby tiles.
 
-Fertilized eggs (base game). Eggs keep their forbidden status when temperature damage turns them into unfertilized eggs.
+### Earlier fixes
 
-Place the mod folder in RimWorld's `Mods` directory with its `About` and `1.7` folders intact. Load it after Harmony and any relevant active DLC. All DLC are optional, and each fix only runs when all its required expansions are active. Disable the standalone Caravan Serum Fix.
+**Noctols enter through lit areas during Unnatural Darkness (Anomaly).**<br>
+Fixed — New quests favor dark entry points. Existing quests keep their arrival mode.
+
+**Caravan serum errors on the world map under a drug policy (Anomaly).**<br>
+Fixed — Serums work with normal timing, doses and effects.
+
+**Ghouls left behind despite “Board colony animals” on gravships (Anomaly and Odyssey).**<br>
+Fixed — Colony ghouls are called too, unless downed, drafted or in a mental break when launch prep starts.
+
+**Cannot build new style-specific buildings after ideoligion reform (Ideology).**<br>
+Fixed — Believers can build the blueprints immediately without reloading.
+
+Only Harmony is required. Load after Harmony and active DLC. DLC are optional. Each fix runs only with its required DLC. Disable WorldLeader's standalone Caravan Serum Fix, included here. Anomaly was developed by Ludeon Studios. https://github.com/fuzser/Caravan-Serum-Fix
