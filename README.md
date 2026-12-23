@@ -1,6 +1,10 @@
 # 泰南不修我来修 / If Tynan Won't Fix It, I Will
 
-RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.0.8](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
+RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.1.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
+
+### 1.1.0
+
+逐项检查游戏版本。官方修复后，对应补丁仅在旧版生效。高于 1.7.5041 rev1065 时暂停补丁，等待核查更新。
 
 ### 1.0.8
 
@@ -73,7 +77,11 @@ RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 
 
 ## English
 
-A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.0.8](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
+A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.1.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
+
+### 1.1.0
+
+Each fix checks the game version. Retired fixes still run on older builds. All fixes pause above 1.7.5041 rev1065 pending review.
 
 ### 1.0.8
 
