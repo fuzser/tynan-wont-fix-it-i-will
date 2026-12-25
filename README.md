@@ -1,6 +1,11 @@
 # 泰南不修我来修 / If Tynan Won't Fix It, I Will
 
-RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
+RimWorld 1.7 原版及官方 DLC 修复合集。以下说明对应[创意工坊 1.2.1](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985)。GitHub 仓库随附的可玩文件目前为 1.0.1，仅含非自然黑暗和商队血清修复，依赖 Harmony 和《异象》。
+
+### 1.2.1
+
+**开启神经过热限制后，跳跃等灵能读条结束却无效（皇权）。**<br>
+修复后，过热倍率只计算一次，未超过上限即可施放。
 
 ### 1.2.0
 
@@ -77,7 +82,12 @@ Mod 设置可逐项开关。新游戏版本沿用上次核查结果。修改后�
 
 ## English
 
-A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
+A fix collection for RimWorld 1.7 and its official expansions. The sections below describe [Workshop version 1.2.1](https://steamcommunity.com/sharedfiles/filedetails/?id=3854261985). The playable files in this repository are currently version 1.0.1, which includes the Unnatural Darkness and caravan serum fixes and requires Harmony and Anomaly.
+
+### 1.2.1
+
+**Skip and other psycasts can fizzle after warmup with the neural heat limit on (Royalty).**<br>
+Fixed — Heat gain scales once. Casts within the limit work.
 
 ### 1.2.0
 
